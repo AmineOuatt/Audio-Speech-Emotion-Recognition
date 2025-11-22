@@ -18,6 +18,16 @@ A simple machine learning application for recognizing emotions from audio speech
 pip install -r requirements.txt
 ```
 
+## Dataset
+
+Download the dataset from Kaggle using the following command:
+
+```bash
+kaggle competitions download -c audio-speech-emotion-recognition
+```
+
+After downloading, extract the dataset and ensure it follows the structure described in the "Dataset Structure" section below.
+
 ## Usage
 
 ### Step 1: Train the Model
