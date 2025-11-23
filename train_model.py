@@ -2,13 +2,13 @@
 Train ML model for Audio Speech Emotion Recognition
 """
 import os
-import pandas as pd
-import numpy as np
-import librosa
-from sklearn.ensemble import RandomForestClassifier
-from sklearn.model_selection import train_test_split
-from sklearn.preprocessing import StandardScaler
-import joblib
+import pandas as pd  # pyright: ignore[reportMissingImports]
+import numpy as np  # pyright: ignore[reportMissingImports]
+import librosa  # pyright: ignore[reportMissingImports]
+from sklearn.ensemble import RandomForestClassifier  # pyright: ignore[reportMissingImports]
+from sklearn.model_selection import train_test_split  # pyright: ignore[reportMissingImports]
+from sklearn.preprocessing import StandardScaler  # pyright: ignore[reportMissingImports]
+import joblib  # pyright: ignore[reportMissingImports]
 import warnings
 warnings.filterwarnings('ignore')
 
@@ -61,7 +61,7 @@ def train_model():
     print("Loading training data...")
     
     # Load training CSV
-    train_df = pd.read_csv('Voice-Emotion-Dataset/train.csv')
+    train_df = pd.read_csv('train.csv')
     
     # Emotion mapping
     emotion_map = {
@@ -81,7 +81,7 @@ def train_model():
     features_list = []
     labels_list = []
     
-    train_dir = 'Voice-Emotion-Dataset/Train'
+    train_dir = 'Train'
     
     for idx, row in train_df.iterrows():
         audio_file = os.path.join(train_dir, row['Filename'])

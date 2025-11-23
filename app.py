@@ -4,10 +4,10 @@ GUI Application for Audio Speech Emotion Recognition
 import os
 import tkinter as tk
 from tkinter import filedialog, messagebox, ttk
-import librosa
-import numpy as np
-import joblib
-import pygame
+import librosa  # pyright: ignore[reportMissingImports]
+import numpy as np  # pyright: ignore[reportMissingImports]
+import joblib  # pyright: ignore[reportMissingImports]
+import pygame  # pyright: ignore[reportMissingImports]
 import warnings
 warnings.filterwarnings('ignore')
 
@@ -92,7 +92,7 @@ class EmotionRecognitionApp:
     
     def select_audio(self):
         """Select audio file from test folder"""
-        test_dir = 'Voice-Emotion-Dataset/Test'
+        test_dir = 'Test'
         
         if not os.path.exists(test_dir):
             messagebox.showerror("Error", f"Test folder not found: {test_dir}")
