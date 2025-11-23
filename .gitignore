@@ -62,7 +62,10 @@ conda/
 *.ipynb
 
 # Model files and checkpoints
-*.pkl
+# Allow models/ and models_improved/ to be uploaded
+# *.pkl
+# models/
+# models_improved/
 *.h5
 *.hdf5
 *.model
@@ -70,7 +73,6 @@ conda/
 *.pt
 *.pth
 *.ckpt
-models/
 checkpoints/
 saved_models/
 
@@ -82,11 +84,16 @@ saved_models/
 *.aac
 *.m4a
 *.wma
-*.csv
+# Keep submission CSV files for reference (submission_improved.csv, First_submission.csv)
+# Exclude other generated submission files if needed
+# submission*.csv
+# First_submission.csv
 *.tsv
 *.xlsx
 *.xls
 Voice-Emotion-Dataset/
+Train/
+Test/
 data/
 datasets/
 *.db
